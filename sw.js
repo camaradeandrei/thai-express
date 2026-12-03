@@ -1,8 +1,8 @@
 // Service worker : l'application fonctionne hors ligne une fois ouverte une première fois.
 // Changer VERSION à chaque mise en ligne pour que les téléphones récupèrent la nouvelle version.
-const VERSION = "thai-express-v1";
+const VERSION = "thai-express-v2";
 const SHELL = [
-  "./", "index.html", "styles.css", "data.js", "app.js", "manifest.webmanifest",
+  "./", "index.html", "styles.css", "data.js", "stories.js", "app.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png",
 ];
 

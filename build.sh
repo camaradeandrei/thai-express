@@ -15,6 +15,8 @@ OUT=dist/thai-express.html
   echo '<canvas id="confetti"></canvas>'
   echo '<script>'
   cat data.js
+  echo
+  cat stories.js
   echo '</script>'
   echo '<script>'
   cat app.js
